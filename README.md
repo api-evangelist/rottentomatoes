@@ -1,4 +1,4 @@
-# Rotten Tomatoes (rottentomatoes)
+# Rotten Tomatoes
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,72 +66,118 @@
 
 Rotten Tomatoes is the leading movie and TV review aggregation platform, providing Tomatometer scores, Audience Scores, critic consensus summaries, and review snippets for movies and television shows. The Rotten Tomatoes API enables approved partners to access Tomatometer and Audience scores, critic and audience reviews, box office lists, movie details, cast information, DVD release data, and search capabilities. API access is managed through the Fandango Developer Network and requires an approved application and a paid license agreement starting at $60,000 annually.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/rottentomatoes/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/rottentomatoes/refs/heads/main/apis.yml)
+**Areas:** Movies · Television · Reviews · Ratings · Tomatometer · Audience Score · Entertainment · Media
 
-## Scope
+## Rotten Tomatoes on APIs.io
 
-- **Type:** Index
+Everything profiled for Rotten Tomatoes is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rottentomatoes/](https://apis.io/providers/rottentomatoes/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (5)
 
-- Movies
-- Television
-- Reviews
-- Ratings
-- Tomatometer
-- Audience Score
-- Entertainment
-- Media
+- [Rotten Tomatoes Detailed Info API](https://apis.io/apis/rottentomatoes/rottentomatoes-detailed-info-api/) — The Detailed Info API from Rotten Tomatoes — 6 operation(s) for detailed info.
+- [Rotten Tomatoes DVD Lists API](https://apis.io/apis/rottentomatoes/rottentomatoes-dvd-lists-api/) — The DVD Lists API from Rotten Tomatoes — 4 operation(s) for dvd lists.
+- [Rotten Tomatoes Movie Lists API](https://apis.io/apis/rottentomatoes/rottentomatoes-movie-lists-api/) — The Movie Lists API from Rotten Tomatoes — 4 operation(s) for movie lists.
+- [Rotten Tomatoes Search API](https://apis.io/apis/rottentomatoes/rottentomatoes-search-api/) — The Search API from Rotten Tomatoes — 1 operation(s) for search.
+- [Rotten Tomatoes Top Level Lists API](https://apis.io/apis/rottentomatoes/rottentomatoes-top-level-lists-api/) — The Top Level Lists API from Rotten Tomatoes — 3 operation(s) for top level lists.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-06-13
-- **Modified:** 2026-06-13
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Rotten Tomatoes API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The Rotten Tomatoes API v1.0 provides access to movie and TV review aggregation data including Tomatometer scores, Audience scores, critic consensus, critic reviews, box office lists, in-theater listings, upcoming releases, DVD rental data, cast information, and movie search. The API is available to approved partners via the Fandango Developer Network and requires a paid license.
+- [Rottentomatoes Agentic Access](https://apis.io/agentic-access/rottentomatoes/rottentomatoes-agentic-access/)
 
-- **Human URL:** [https://developer.fandango.com/rotten_tomatoes](https://developer.fandango.com/rotten_tomatoes)
-- **Base URL:** `http://api.rottentomatoes.com/api/public/v1.0`
+#### JSON Schema (4)
 
-#### Tags
+The data models the API reads and writes.
 
-- Movies
-- Television
-- Tomatometer
-- Reviews
-- Ratings
-- Box Office
-- DVD
-- Search
+- [Cast](https://apis.io/schemas/rottentomatoes/cast/)
+- [Movie](https://apis.io/schemas/rottentomatoes/movie/)
+- [MovieList](https://apis.io/schemas/rottentomatoes/movie-list/)
+- [Review](https://apis.io/schemas/rottentomatoes/review/)
 
-#### Properties
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Movie Context](https://apis.io/jsonld/rottentomatoes/movie/)
+
+#### Examples (4)
+
+Example requests and responses.
+
+- [Cast](https://apis.io/examples/rottentomatoes/cast/)
+- [Movie](https://apis.io/examples/rottentomatoes/movie/)
+- [Movie List](https://apis.io/examples/rottentomatoes/movie-list/)
+- [Review List](https://apis.io/examples/rottentomatoes/review-list/)
+
+#### Collections (5)
+
+Postman and Open Collection request collections.
+
+- [Rotten Tomatoes Detailed Info API](https://apis.io/collections/rottentomatoes/open-rottentomatoes-detailed-info-api/)
+- [Rotten Tomatoes Detailed Info DVD Lists API](https://apis.io/collections/rottentomatoes/open-rottentomatoes-dvd-lists-api/)
+- [Rotten Tomatoes Detailed Info Movie Lists API](https://apis.io/collections/rottentomatoes/open-rottentomatoes-movie-lists-api/)
+- [Rotten Tomatoes Detailed Info Search API](https://apis.io/collections/rottentomatoes/open-rottentomatoes-search-api/)
+- [Rotten Tomatoes Detailed Info Top Level Lists API](https://apis.io/collections/rottentomatoes/open-rottentomatoes-top-level-lists-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Rotten Tomatoes — jsonschema rules](https://apis.io/rules/rottentomatoes/rottentomatoes-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Rottentomatoes Authentication](https://apis.io/security/rottentomatoes/rottentomatoes-authentication/)
+- [Rottentomatoes Domain Security](https://apis.io/security/rottentomatoes/rottentomatoes-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Plans](https://apis.io/plans/rottentomatoes/plans/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Rate Limits](https://apis.io/rate-limits/rottentomatoes/rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Finops](https://apis.io/finops/rottentomatoes/finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Documentation](https://developer.fandango.com/rotten_tomatoes)
-- [Terms of Service](https://developer.fandango.com/Fandango_Terms_of_Service)
-- [Terms Of Use](https://www.rottentomatoes.com/policies/terms-of-use)
-- [Privacy Policy](https://www.versantprivacy.com/privacy)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/rotten-tomatoes/master/rotten-tomatoes-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Workspace](https://www.postman.com/api-evangelist/rotten-tomatoes/overview)
-- [Business Proposal Form](https://fandango.az1.qualtrics.com/jfe/form/SV_0ieuKEYpn4S7nnM)
-- [Plans](https://raw.githubusercontent.com/api-evangelist/rottentomatoes/refs/heads/main/plans/plans.yml)
-- [Rate Limits](https://raw.githubusercontent.com/api-evangelist/rottentomatoes/refs/heads/main/rate-limits/rate-limits.yml)
-- [Fin Ops](https://raw.githubusercontent.com/api-evangelist/rottentomatoes/refs/heads/main/finops/finops.yml)
+- [Blog](https://editorial.rottentomatoes.com/feed/)
+- [Terms of service](https://developer.fandango.com/Fandango_Terms_of_Service)
+- [Privacy policy](https://www.versantprivacy.com/privacy)
 
-## Common Properties
+## API Evangelist rating
 
-- [Documentation](https://developer.fandango.com/rotten_tomatoes)
-- [Terms of Service](https://developer.fandango.com/Fandango_Terms_of_Service)
-- [Privacy Policy](https://www.versantprivacy.com/privacy)
-- [Licensing](https://www.rottentomatoes.com/help_desk/licensing)
-- [Contact](https://support.fandango.com/en_us/contact/contact-us-fandango-rkksORSDO?from=RT)
-- [Postman Workspace](https://www.postman.com/api-evangelist/rotten-tomatoes/overview)
-- [Git Hub](https://github.com/api-evangelist/rotten-tomatoes)
+**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
 
-## Maintainers
+This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Rotten Tomatoes: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/rottentomatoes/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
