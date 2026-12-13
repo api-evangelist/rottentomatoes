@@ -88,7 +88,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Rottentomatoes Agentic Access](https://apis.io/agentic-access/rottentomatoes/rottentomatoes-agentic-access/)
+- [Rotten Tomatoes Agentic Access](https://apis.io/agentic-access/rottentomatoes/rottentomatoes-agentic-access/)
 
 #### JSON Schema (4)
 
@@ -124,18 +124,19 @@ Postman and Open Collection request collections.
 - [Rotten Tomatoes Detailed Info Search API](https://apis.io/collections/rottentomatoes/open-rottentomatoes-search-api/)
 - [Rotten Tomatoes Detailed Info Top Level Lists API](https://apis.io/collections/rottentomatoes/open-rottentomatoes-top-level-lists-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Rotten Tomatoes — jsonschema rules](https://apis.io/rules/rottentomatoes/rottentomatoes-jsonschema-spectral-rules/)
+- [Rotten Tomatoes API Rules](https://apis.io/rules/rottentomatoes/rottentomatoes-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Rottentomatoes Authentication](https://apis.io/security/rottentomatoes/rottentomatoes-authentication/)
-- [Rottentomatoes Domain Security](https://apis.io/security/rottentomatoes/rottentomatoes-domain-security/)
+- [Rotten Tomatoes Authentication](https://apis.io/security/rottentomatoes/rottentomatoes-authentication/)
+- [Rotten Tomatoes Domain Security](https://apis.io/security/rottentomatoes/rottentomatoes-domain-security/)
 
 #### Plans and pricing (1)
 
@@ -159,6 +160,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
+- [Website](https://www.rottentomatoes.com)
 - [Documentation](https://developer.fandango.com/rotten_tomatoes)
 - [Blog](https://editorial.rottentomatoes.com/feed/)
 - [Terms of service](https://developer.fandango.com/Fandango_Terms_of_Service)
@@ -166,9 +168,51 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 31.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 46.4 |
+| Contract governance | 9.8 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 31.9 |
+
+**Agent readiness 24.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rottentomatoes/](https://apis.io/providers/rottentomatoes/).
 
 ## How this profile is made
 
